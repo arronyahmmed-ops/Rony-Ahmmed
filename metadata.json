@@ -1,0 +1,10 @@
+{
+  "name": "Staff Check-In & GPS Attendance Tracker",
+  "description": "Real-time staff check-in/out app with GPS location tracking, geofence validation, and automated manager attendance reports.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
